@@ -1,0 +1,25 @@
+<resources>
+    <string name="logo">Logo</string>
+    <string name="app_name">BangKoToProject</string>
+    <string name="error_message">Invalid Input</string>
+    <string name="welcome_message">Welcome to CashG!</string>
+    <string name="user_name">Ivan</string>
+    <string name="menu_button">Menu</string>
+    <string name="txt_balance">Balance</string>
+    <string name="balance">₱ 1,423,657.00</string>
+    <string name="phone">09123456789</string>
+    <string name="icon_transfer">Send Money</string>
+    <string name="icon_bills">Bills</string>
+    <string name="icon_scan">Scan</string>
+    <string name="icon_loans">Loans</string>
+    <string name="icon_deposit">Deposit</string>
+    <string name="icon_rewards">Rewards</string>
+    <string name="icon_savings">Savings</string>
+    <string name="icon_more">More</string>
+    <string name="icon_home">Home</string>
+    <string name="icon_transaction">Transaction History</string>
+    <string name="icon_profile">Profile</string>
+    <string name="login_button">Login</string>
+    <string name="signup_button">Sign up</string>
+    <string name="motto">The Most Trusted E-Money App</string>
+</resources>

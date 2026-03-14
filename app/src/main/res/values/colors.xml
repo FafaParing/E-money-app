@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_light">#F3F6FB</color>
+    <color name="header_start">#4A90E2</color>
+    <color name="header_end">#7B61FF</color>
+    <color name="card_start">#2F80ED</color>
+    <color name="card_end">#56CCF2</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="primary_blue">#0D47A1</color>
+    <color name="gold">#FFC107</color>
+    <color name="red">#FF0000</color>
+</resources>
